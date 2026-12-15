@@ -71,7 +71,7 @@
 ### 2. Formulation faible en dimension un
 * motivation : notion de solution faible pour $-u''+u=f$ sur $]0,1[$, conditions de Neumann
 * définition de $\mathrm{H}^1(]0,1[)$ et propriétés (caractère hilbertien, injection $\mathscr{C}^0([0,1])$, intégration par parties)
-* théorème de Riesz (complément du III)
+* théorème de Riesz (complément du Ch. 3)
 * démarche variationnelle :
     * A. Toute solution forte est solution faible
     * B. Existence et unicité de solution faible
