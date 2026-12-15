@@ -1,0 +1,42 @@
+# Rebuild the static site (docs/) from the Markdown files with Documenter.jl (documenter/make.jl) and commit it.
+# GitHub Pages is then served from the folder /docs of the branch main.
+name: Build site
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "docs/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-site
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: julia-actions/setup-julia@v2
+        with:
+          version: "1"
+      - uses: julia-actions/cache@v2
+      - name: Install Documenter
+        run: julia --project=documenter -e 'using Pkg; Pkg.instantiate()'
+      - name: Build docs/ (Documenter.jl, see documenter/make.jl)
+        run: julia --project=documenter documenter/make.jl
+      - name: Commit docs/ if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          if git diff --cached --quiet; then
+            echo "docs/ is up to date"
+          else
+            git commit -m "Rebuild site (docs/)"
+            git push
+          fi
