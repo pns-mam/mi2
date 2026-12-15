@@ -5,7 +5,7 @@
 # Mathématiques de l'ingénieur.e 2
 # 2026-27
 
-## I. Calcul différentiel
+## Ch. 1 - Calcul différentiel
 
 ### 1. Dérivée
 * dérivabilité locale et propriétés (unicité, continuité), dérivabilité globale
@@ -25,7 +25,7 @@
 * théorème des fonctions implicites
 * algorithme de Newton
 
-## II. Espaces vectoriels normés
+## Ch. 2 - Espaces vectoriels normés
 * norme, boules ouvertes et fermées
 * parties ouvertes, fermées, adhérence
 * suites, caractérisation séquentielle des parties fermées
@@ -33,7 +33,7 @@
 * suites de Cauchy, parties complètes, théorème du point fixe
 * parties compactes, cas de la dimension finie, image continue d'un compact
 
-## III. Espaces de Hilbert
+## Ch. 3 - Espaces de Hilbert
 ### 1. Produit scalaire
 * produit scalaire, théorème de Cauchy-Schwarz, norme associée (Minkowski)
 * espace préhilbertien, hilbertien, euclidien
@@ -56,7 +56,7 @@
 * transformée de Fourier discrète, FFT
 * extension au cas multidimensionnel
 
-## IV. Formulation faible de problèmes aux limites
+## Ch. 4 - Formulation faible de problèmes aux limites
 ### 1. Distributions
 * motivation : solutions généralisées de $xy'(x)=0$
 * ensemble $\mathscr{D}(\Omega)$ (dimension un), exemple canonique de fonction plate
