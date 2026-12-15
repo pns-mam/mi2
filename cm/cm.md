@@ -84,8 +84,7 @@
 * [I. Beschastnyi](https://sites.google.com/view/ivan-bes)
 
 ## Évaluation
-* 2 EX CC (coeff. 1 tous les deux)
-* 1 EX terminal (coeff. 2)
+* 3 EX CC (tous coeff. 1)
 
 ## Bibliographie
 1. Brézis, H. _Analyse fonctionnelle, théorie \& applications._ Dunod, 2005.
