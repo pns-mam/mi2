@@ -32,3 +32,34 @@
 [Exam CC no. 2 (2018-19)](exam-cc2-old/exam-cc2.md)
 
 [Exam (2018-19)](exam-old/exam.md)
+
+# Bibliographie
+
+Brézis, H. _Analyse fonctionnelle, théorie & applications._ Dunod, 2005.
+
+[Exo7. Cours de mathématiques de première année.](http://exo7.emath.fr)
+
+Gasquet, C.; Witomski, P. _Analyse de Fourier et applications._ Dunod, 2000.
+
+Liret, F.; Martinais, D. _Analyse : cours de première année._ Dunod, 2003.
+
+Monasse, D. _Cours de Mathématiques pour les classes MP et MP*._ Vuibert, 1997.
+
+Schwartz, L. _Méthodes mathématiques pour les sciences physiques._ Hermann, 1966.
+
+Zuily, C. _Éléments de distributions et d'équations aux dérivées partielles._ Dunod, 2002.
+
+# Évaluation
+2 exams CC (coeff. 1 tous les deux)
+
+1 exam terminal (coeff. 2)
+
+# Organisation
+
+12 séances (1 séance = 1H CM + 2H TD)
+
+# Intervenants
+
+[J.-B. Caillau](mailto:jean-baptiste.caillau@univ-cotedazur.fr)
+
+[I. Beschastnyi](https://sites.google.com/view/ivan-bes)

@@ -81,7 +81,7 @@
 ## Organisation et intervenants
 * 12 séances (1 séance = 1H CM + 2H TD)
 * [J.-B. Caillau](mailto:jean-baptiste.caillau@univ-cotedazur.fr)
-* [L. Monasse](mailto:laurent.monasse@inria.fr)
+* [I. Beschastnyi](https://sites.google.com/view/ivan-bes)
 
 ## Évaluation
 * 2 EX CC (coeff. 1 tous les deux)
